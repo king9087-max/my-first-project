@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- SEO Meta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Jewelry Store - Elegant designs for modern women">
+    <meta name="keywords" content="jewelry, rings, necklaces, premium jewelry">
+    <meta name="author" content="Your Store">
+
+    <title>Premium Jewelry</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/lucide@latest/dist/umd/lucide.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Icons (VERY LIGHT CDN) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header id="header">
+
+        <div class="container">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="images/image-b.jpg" alt="logo">
+            </div>
+
+            <!-- NAVIGATION -->
+            <nav class="nav">
+
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+            </nav>
+
+            <!-- RIGHT ICONS -->
+            <div class="icons">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                <!-- Mobile Menu -->
+                <i class="fa-solid fa-bars menu-toggle"></i>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <section class="check-outt">
+        <main class="checkout-container">
+
+            <h1 class="checkout-heading">Checkout</h1>
+
+            <div class="checkout-layout">
+
+                <!-- LEFT SIDE FORM -->
+                <form class="checkout-form">
+
+                    <h2>Shipping Details</h2>
+
+                    <div class="form-group inpup-top">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+
+                    <div class="form-group inpup-top ">
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+
+                    <div class="form-row inpup-top">
+                        <input type="text" placeholder="City" required>
+                    </div>
+
+                    <div class="form-group inpup-top">
+                        <input type="text" placeholder="Full Address" required>
+                    </div>
+                    <div class="form-group inpup-top">
+                        <textarea class="note" placeholder="Write your delivery instructions..." maxlength="200"
+                            rows="4"required></textarea>
+                    </div>
+
+                    <!-- PAYMENT -->
+                    <h2>Payment Method</h2>
+
+                    <label class="payment-box active">
+                        <input type="radio" name="payment" checked>
+                        <span>Cash on Delivery</span>
+                    </label>
+
+                    <label class="payment-box">
+                        <input type="radio" name="payment">
+                        <span>Bank Transfer</span>
+                    </label>
+
+                    <button type="submit" class="place-order-btn">
+                        Place Order
+                    </button>
+
+                </form>
+
+
+                <!-- RIGHT SUMMARY -->
+                <div class="order-summary">
+
+                    <h2>Your Order</h2>
+
+                    <div class="order-item">
+                        <span>Heart Necklace x1</span>
+                        <span>$25</span>
+                    </div>
+
+                    <div class="order-item">
+                        <span>Delivery</span>
+                        <span>Free</span>
+                    </div>
+
+                    <div class="order-total">
+                        <span>Total</span>
+                        <span>$25</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </section>
+
+
+    <footer class="footer">
+
+        <div class="container footer-wrapper">
+
+            <!-- BRAND -->
+            <div class="footer-col brand-col">
+                <h2 class="footer-logo">ABC</h2>
+
+                <p class="footer-about">
+                    ABC creates timeless jewelry designed to celebrate elegance and individuality.
+                    Our pieces blend modern style with lasting quality, helping you shine with confidence every day.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i data-lucide="facebook"></i></a>
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                </ul>
+            </div>
+
+
+            <!-- CATEGORIES -->
+            <div class="footer-col">
+                <h3>Categories</h3>
+
+                <ul>
+                    <li><a href="#">Rings</a></li>
+                    <li><a href="#">Necklaces</a></li>
+                    <li><a href="#">Bracelets</a></li>
+                    <li><a href="#">Earrings</a></li>
+                </ul>
+            </div>
+
+
+            <!-- NEWSLETTER -->
+            <div class="footer-col">
+                <h3>Stay Updated</h3>
+
+                <p class="newsletter-text">
+                    Subscribe to get special offers, free giveaways, and new arrivals.
+                </p>
+
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- BOTTOM LINE -->
+        <div class="footer-bottom">
+            © 2026 ABC. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+
+
+
+    <script src="js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- SEO Meta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Jewelry Store - Elegant designs for modern women">
+    <meta name="keywords" content="jewelry, rings, necklaces, premium jewelry">
+    <meta name="author" content="Your Store">
+
+    <title>Premium Jewelry</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/lucide@latest/dist/umd/lucide.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Icons (VERY LIGHT CDN) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header id="header">
+
+        <div class="container">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="images/logo.png" alt="logo">
+            </div>
+
+            <!-- NAVIGATION -->
+            <nav class="nav">
+
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Collections</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+            </nav>
+
+            <!-- RIGHT ICONS -->
+            <div class="icons">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                <!-- Mobile Menu -->
+                <i class="fa-solid fa-bars menu-toggle"></i>
+
+            </div>
+
+        </div>
+
+    </header>
+
+  <main class="cart-container">
+
+    <h1 class="cart-heading">Shopping Cart</h1>
+
+    <div class="cart-layout">
+
+        <!-- LEFT SIDE -->
+        <div class="cart-items">
+
+            <!-- ITEM -->
+            <div class="cart-item">
+
+                <img src="images/bdn.jpg" class="cart-img">
+
+                <div class="cart-info">
+                    <h3 class="cart-product-title">Premium Heart Necklace</h3>
+                    <p class="cart-price">$25</p>
+
+                    <div class="quantity-box">
+                        <button class="qty-btn minus">-</button>
+                        <span class="qty">1</span>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                </div>
+
+                <div class="cart-right">
+                    <p class="cart-total">$25</p>
+                    <button class="remove-btn">Remove</button>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE SUMMARY -->
+        <div class="cart-summary">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span>$25</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Delivery</span>
+                <span>Free</span>
+            </div>
+
+            <div class="summary-total">
+                <span>Total</span>
+                <span>$25</span>
+            </div>
+
+            <button class="checkout-btn">
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+    <footer class="footer">
+
+        <div class="container footer-wrapper">
+
+            <!-- BRAND -->
+            <div class="footer-col brand-col">
+                <h2 class="footer-logo">ABC</h2>
+
+                <p class="footer-about">
+                    ABC creates timeless jewelry designed to celebrate elegance and individuality.
+                    Our pieces blend modern style with lasting quality, helping you shine with confidence every day.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#"><i data-lucide="facebook"></i></a>
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                </div>
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                </ul>
+            </div>
+
+
+            <!-- CATEGORIES -->
+            <div class="footer-col">
+                <h3>Categories</h3>
+
+                <ul>
+                    <li><a href="#">Rings</a></li>
+                    <li><a href="#">Necklaces</a></li>
+                    <li><a href="#">Bracelets</a></li>
+                    <li><a href="#">Earrings</a></li>
+                </ul>
+            </div>
+
+
+            <!-- NEWSLETTER -->
+            <div class="footer-col">
+                <h3>Stay Updated</h3>
+
+                <p class="newsletter-text">
+                    Subscribe to get special offers, free giveaways, and new arrivals.
+                </p>
+
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- BOTTOM LINE -->
+        <div class="footer-bottom">
+            © 2026 ABC. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+
+
+
+
+    <script src="js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
